@@ -12,18 +12,18 @@ const Tatuajes = () => {
   const [selectedImage, setSelectedImage] = useState<ImageData | null>(null);
 
   const images: ImageData[] = [
-    { src: "/imagenes/tatus/conejillo 1.jpg", title: "Conejo saltando", description: "Tatuaje conejo saltando con puntillismo de arrastre y formas orgánicas." },
-    { src: "/imagenes/tatus/conejillo 2.jpg", title: "Conejo", description: "Tatuaje conejo sentado con puntillismo de arrastre." },
-    { src: "/imagenes/tatus/gatiño 1 r.jpg", title: "Medallón Ulises", description: "Tatuaje medallón con el gato bebé de mi abuela llamado Ulises." },
-    { src: "/imagenes/tatus/lirio r.jpg", title: "Lily", description: "Tatuaje encargo de un lirio estilo más blackwork." },
-    { src: "/imagenes/tatus/marco con flor r.jpg", title: "Marco con flores", description: "Tatuaje encargo de flores en marco ornamental." },
-    { src: "/imagenes/tatus/nana.jpg", title: "Nana", description: "Tatuaje del anime Nana de Ai Yazawa." },
-    { src: "/imagenes/tatus/tatu no surprises r.jpg", title: "No alarm and no surprises", description: "Tatuaje encargo de una casa abandonada con la frase No alarm No surprises haciendo referencia a la canción No surprises de Radiohead." },
-    { src: "/imagenes/tatus/yuno.jpg r.jpg", title: "Yuno Gasai", description: "Tatuaje de Yuno Gasai del anime Mirai Nikki con un poco de cibersigilismo." },
-    { src: "/imagenes/tatus/tatu libélula clarito r.jpg", title: "Libélula", description: "Tatuaje encargo de libélula con estilo puntillismo de arrastre." },
-    { src: "/imagenes/tatus/escarabajo.jpg", title: "Escarabajo", description: "Tatuaje encargo de un escarabajo." },
-    { src: "/imagenes/tatus/sol tatu r.jpg", title: "Sol cibersigilismo", description: "Tatuaje encargo de un sol estilo cibersigilismo." },
-    { src: "/imagenes/tatus/flores lalita r.jpg", title: "Lycoris Radiata", description: "Tatuaje encargo de unas flores Lycoris Radiata o lirio araña a color." },
+    { src: "/mi-portafolio/imagenes/tatus/conejillo 1.jpg", title: "Conejo saltando", description: "Tatuaje conejo saltando con puntillismo de arrastre y formas orgánicas." },
+    { src: "/mi-portafolio/imagenes/tatus/conejillo 2.jpg", title: "Conejo", description: "Tatuaje conejo sentado con puntillismo de arrastre." },
+    { src: "/mi-portafolio/imagenes/tatus/gatiño 1 r.jpg", title: "Medallón Ulises", description: "Tatuaje medallón con el gato bebé de mi abuela llamado Ulises." },
+    { src: "/mi-portafolio/imagenes/tatus/lirio r.jpg", title: "Lily", description: "Tatuaje encargo de un lirio estilo más blackwork." },
+    { src: "/mi-portafolio/imagenes/tatus/marco con flor r.jpg", title: "Marco con flores", description: "Tatuaje encargo de flores en marco ornamental." },
+    { src: "/mi-portafolio/imagenes/tatus/nana.jpg", title: "Nana", description: "Tatuaje del anime Nana de Ai Yazawa." },
+    { src: "/mi-portafolio/imagenes/tatus/tatu no surprises r.jpg", title: "No alarm and no surprises", description: "Tatuaje encargo de una casa abandonada con la frase No alarm No surprises haciendo referencia a la canción No surprises de Radiohead." },
+    { src: "/mi-portafolio/imagenes/tatus/yuno.jpg r.jpg", title: "Yuno Gasai", description: "Tatuaje de Yuno Gasai del anime Mirai Nikki con un poco de cibersigilismo." },
+    { src: "/mi-portafolio/imagenes/tatus/tatu libélula clarito r.jpg", title: "Libélula", description: "Tatuaje encargo de libélula con estilo puntillismo de arrastre." },
+    { src: "/mi-portafolio/imagenes/tatus/escarabajo.jpg", title: "Escarabajo", description: "Tatuaje encargo de un escarabajo." },
+    { src: "/mi-portafolio/imagenes/tatus/sol tatu r.jpg", title: "Sol cibersigilismo", description: "Tatuaje encargo de un sol estilo cibersigilismo." },
+    { src: "/mi-portafolio/imagenes/tatus/flores lalita r.jpg", title: "Lycoris Radiata", description: "Tatuaje encargo de unas flores Lycoris Radiata o lirio araña a color." },
   ];
 
   useEffect(() => {

@@ -12,13 +12,13 @@ const Ilustracion = () => {
   const [selectedImage, setSelectedImage] = useState<ImageData | null>(null);
 
   const images: ImageData[] = [
-    { src: "/imagenes/ilustracion/cordero xilo2.jpg", title: "Cordero", description: "Ilustración de un cordero con la palabra Soul." },
-    { src: "/imagenes/ilustracion/pearlsangre.jpg", title: "Pearl", description: "Ilustración de la protagonista Pearl de la película Pearl dirigida por Ti West." },
-    { src: "/imagenes/ilustracion/yo uwuAMARILLO.jpg", title: "Yo", description: "Ilustración en la que me intenté representar de manera ilustrativa." },
-    { src: "/imagenes/ilustracion/xilo conejo def.jpg", title: "Heavenly Angel", description: "Ilustración de un conejo durmiendo entre lirios con la frase Heavenly Angel, haciendo referencia a la canción de Patience & Prudence." },
-    { src: "/imagenes/ilustracion/pucca garu sin bordes.jpg", title: "Pucca y Garu", description: "Ilustración de Pucca y Garu con diversos elementos." },
-    { src: "/imagenes/ilustracion/poetica2.2.jpg", title: "Laura Palmer is dead", description: "Ilustración y collage digital del personaje Laura Palmer de Twin Peaks." },
-    { src: "/imagenes/ilustracion/imprimir hk 2.jpg", title: "Hollow Knight", description: "Ilustración del videojuego 2D Hollow Knight." },
+    { src: "/mi-portafolio/imagenes/ilustracion/cordero xilo2.jpg", title: "Cordero", description: "Ilustración de un cordero con la palabra Soul." },
+    { src: "/mi-portafolio/imagenes/ilustracion/pearlsangre.jpg", title: "Pearl", description: "Ilustración de la protagonista Pearl de la película Pearl dirigida por Ti West." },
+    { src: "/mi-portafolio/imagenes/ilustracion/yo uwuAMARILLO.jpg", title: "Yo", description: "Ilustración en la que me intenté representar de manera ilustrativa." },
+    { src: "/mi-portafolio/imagenes/ilustracion/xilo conejo def.jpg", title: "Heavenly Angel", description: "Ilustración de un conejo durmiendo entre lirios con la frase Heavenly Angel, haciendo referencia a la canción de Patience & Prudence." },
+    { src: "/mi-portafolio/imagenes/ilustracion/pucca garu sin bordes.jpg", title: "Pucca y Garu", description: "Ilustración de Pucca y Garu con diversos elementos." },
+    { src: "/mi-portafolio/imagenes/ilustracion/poetica2.2.jpg", title: "Laura Palmer is dead", description: "Ilustración y collage digital del personaje Laura Palmer de Twin Peaks." },
+    { src: "/mi-portafolio/imagenes/ilustracion/imprimir hk 2.jpg", title: "Hollow Knight", description: "Ilustración del videojuego 2D Hollow Knight." },
   ];
 
   useEffect(() => {

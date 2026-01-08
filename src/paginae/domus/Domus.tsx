@@ -8,7 +8,7 @@ export const Domus = () => {
 
       <img
         className="fixed top-0 left-0 w-full h-full object-cover opacity-40 -z-10"
-        src="/imagenes/retal.jpeg"
+        src="imagenes/retal.jpeg"
         alt=""
       />
 

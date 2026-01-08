@@ -12,11 +12,11 @@ const Xilografia = () => {
   const [selectedImage, setSelectedImage] = useState<ImageData | null>(null);
 
   const images: ImageData[] = [
-    { src: "/imagenes/xilo/hollow.jpg", title: "Hollow Knight", description: "Estampa realizada en linóleo A4 del vieojuego Hollow Knight." },
-    { src: "/imagenes/xilo/pucca.jpg", title: "Pucca y Garu", description: "Estampa realizada en contrachapado A4 de Pucca y Garu." },
-    { src: "/imagenes/xilo/silenthill.jpg", title: "Silent Hill 2", description: "Estampa realizada en linóleo A4 del videojuego Silent Hill 2" },
-    { src: "/imagenes/xilo/heavenly.jpg", title: "Heavenly Angel", description: "Estampa realizada en tablero DM de 40x40cm con la técnica de plancha perdida de un conejo durmiendo entre unos lirios." },
-    { src: "/imagenes/xilo/blackswan.jpg", title: "Nina, Daisy y Pearl", description: "Estampa realizada en tres linóleos diferentes de tamaño A5 cada uno, tres personajes femeninos de tres películas distintas: Nina de Black Swan, Daisy de Girl Interrupted y Pearl de Pearl." },
+    { src: "/mi-portafolio/imagenes/xilo/hollow.jpg", title: "Hollow Knight", description: "Estampa realizada en linóleo A4 del vieojuego Hollow Knight." },
+    { src: "/mi-portafolio/imagenes/xilo/pucca.jpg", title: "Pucca y Garu", description: "Estampa realizada en contrachapado A4 de Pucca y Garu." },
+    { src: "/mi-portafolio/imagenes/xilo/silenthill.jpg", title: "Silent Hill 2", description: "Estampa realizada en linóleo A4 del videojuego Silent Hill 2" },
+    { src: "/mi-portafolio/imagenes/xilo/heavenly.jpg", title: "Heavenly Angel", description: "Estampa realizada en tablero DM de 40x40cm con la técnica de plancha perdida de un conejo durmiendo entre unos lirios." },
+    { src: "/mi-portafolio/imagenes/xilo/blackswan.jpg", title: "Nina, Daisy y Pearl", description: "Estampa realizada en tres linóleos diferentes de tamaño A5 cada uno, tres personajes femeninos de tres películas distintas: Nina de Black Swan, Daisy de Girl Interrupted y Pearl de Pearl." },
   ];
 
   useEffect(() => {

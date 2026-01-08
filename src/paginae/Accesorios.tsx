@@ -11,22 +11,22 @@ const Accesorios = () => {
   const [selectedImage, setSelectedImage] = useState<ImageData | null>(null);
 
   const images: ImageData[] = [
-    { src: "/imagenes/charms/charm1.jpg", title: "Llavero 1" },
-    { src: "/imagenes/charms/charm2.jpg", title: "Llavero 2" },
-    { src: "/imagenes/charms/charm3.jpg", title: "Llavero 3"},
-    { src: "/imagenes/charms/charm4.JPG", title: "Llavero 4" },
-    { src: "/imagenes/charms/charm5.JPG", title: "Llavero 5" },
-    { src: "/imagenes/charms/charm6.jpg", title: "Llavero 6" },
-    { src: "/imagenes/charms/charm7.jpg", title: "Llavero 7" },
-    { src: "/imagenes/charms/charm8.jpg", title: "Llavero 8" },
-    { src: "/imagenes/charms/charm9.jpg", title: "Llavero 9" },
-    { src: "/imagenes/charms/charm10.jpg", title: "Llaveros 10" },
-    { src: "/imagenes/charms/collar1.jpg", title: "Collar 1" },
-    { src: "/imagenes/charms/collar2.jpg", title: "Collar 2" },
-    { src: "/imagenes/charms/collar3.jpg", title: "Collar 3" },
-    { src: "/imagenes/charms/collar4.jpg", title: "Collar 4" },
-    { src: "/imagenes/charms/libro1.jpg", title: "Marcapáginas" },
-    { src: "/imagenes/charms/pendientes.jpg", title: "Pendientes" },
+    { src: "/mi-portafolio/imagenes/charms/charm1.jpg", title: "Llavero 1" },
+    { src: "/mi-portafolio/imagenes/charms/charm2.jpg", title: "Llavero 2" },
+    { src: "/mi-portafolio/imagenes/charms/charm3.jpg", title: "Llavero 3"},
+    { src: "/mi-portafolio/imagenes/charms/charm4.JPG", title: "Llavero 4" },
+    { src: "/mi-portafolio/imagenes/charms/charm5.JPG", title: "Llavero 5" },
+    { src: "/mi-portafolio/imagenes/charms/charm6.jpg", title: "Llavero 6" },
+    { src: "/mi-portafolio/imagenes/charms/charm7.jpg", title: "Llavero 7" },
+    { src: "/mi-portafolio/imagenes/charms/charm8.jpg", title: "Llavero 8" },
+    { src: "/mi-portafolio/imagenes/charms/charm9.jpg", title: "Llavero 9" },
+    { src: "/mi-portafolio/imagenes/charms/charm10.jpg", title: "Llaveros 10" },
+    { src: "/mi-portafolio/imagenes/charms/collar1.jpg", title: "Collar 1" },
+    { src: "/mi-portafolio/imagenes/charms/collar2.jpg", title: "Collar 2" },
+    { src: "/mi-portafolio/imagenes/charms/collar3.jpg", title: "Collar 3" },
+    { src: "/mi-portafolio/imagenes/charms/collar4.jpg", title: "Collar 4" },
+    { src: "/mi-portafolio/imagenes/charms/libro1.jpg", title: "Marcapáginas" },
+    { src: "/mi-portafolio/imagenes/charms/pendientes.jpg", title: "Pendientes" },
   ];
 
   useEffect(() => {

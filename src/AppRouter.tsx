@@ -10,7 +10,7 @@ import Accesorios from './paginae/Accesorios';
 
 export const AppRouter = () => {
     return (
-        <BrowserRouter>
+        <BrowserRouter basename="/mi-portafolio/">
         
         <Routes>
 

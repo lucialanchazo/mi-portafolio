@@ -31,7 +31,7 @@ const ObrasPictoricas = () => {
  
   const images: ImageData[] = [
     {
-      src: "/imagenes/obraspictoricas/infancia.jpg",
+      src: "/mi-portafolio/imagenes/obraspictoricas/infancia.jpg",
       description:
         "Obra en la que experimento con el collage de acrílico y la superposición de telas, fusionando imágenes y elementos simbólicos de mi infancia junto con elementos actuales que me inspiran.",
       info: {
@@ -42,7 +42,7 @@ const ObrasPictoricas = () => {
       },
     },
     {
-      src: "/imagenes/obraspictoricas/patitofeo.jpeg",
+      src: "/mi-portafolio/imagenes/obraspictoricas/patitofeo.jpeg",
       description:
         "Obra en la que experimento por primera vez con la encáustica, explorando sus posibilidades mientras realizo un autorretrato de mi infancia.",
       info: {
@@ -53,7 +53,7 @@ const ObrasPictoricas = () => {
       },
     },
     {
-      src: "/imagenes/obraspictoricas/recuerdo.jpg",
+      src: "/mi-portafolio/imagenes/obraspictoricas/recuerdo.jpg",
       description:
         "La obra representa una escena de dos figuras infantiles  que se sitúan en un espacio doméstico cargado de nostalgia. A través de una paleta cálida y contrastada también con tonos fríos se crea una atmósfera entre lo íntimo y lo onírico. El uso de ceras de colores remite al trazo espontáneo propio de la niñez, aportando cierta cualidad naif, este recurso busca evocar la mirada pura de los niños frente a la complejidad emocional de un adulto. El espejo roto y el texto incorporado hacen referencia a un poema de Sylvia Plath llamado “Child” cuyo tono refleja esa realidad inevitable del paso del tiempo, la pérdida de la inocencia y la persistencia del recuerdo. El espejo además actúa como un umbral entre lo real y lo emocional, sugiriendo reflexión sobre la identidad y la mirada hacia el pasado. Inspirada en el simbolismo, la obra busca transmitir un estado interior antes que una narrativa, utilizando los símbolos, el color y la palabra como vehículos de introspección.",
       info: {
@@ -64,7 +64,7 @@ const ObrasPictoricas = () => {
       },
     },
     {
-      src: "/imagenes/obraspictoricas/durmiendo.jpg",
+      src: "/mi-portafolio/imagenes/obraspictoricas/durmiendo.jpg",
       description:
         "La obra representa una escena onírica en la que una figura femenina yace dormida junto a un cordero. Este animal actúa como un símbolo del yo infantil, representando la inocencia, la vulnerabilidad y la pureza que permanecen en la memoria. Al situar la figura femenina en donde me represento actualmente el cuadro se convierte en un autorretrato doble, una convivencia entre mi presente y mi pasado. En referencia a los elementos del entorno, las estrellas espirales y formas doradas evocan al lenguaje del surrealismo, donde los sueños, el subconsciente y la poesía interior cobran sentido, las formas representan el fluir del pensamiento y la conexión entre el descanso y la imaginación. Respecto al color, el uso predominante del azul crea una atmosfera introspectiva pero también sugiere cierta tristeza vinculada al paso del tiempo. Frente a ello, los amarillos irrumpen como una luz que simboliza los recuerdos cálidos. La obra en definitiva explora la unión entre el sueño y la identidad, transformando la memoria personal en un espacio poético y simbólico.",
       info: {
@@ -76,7 +76,7 @@ const ObrasPictoricas = () => {
     },
 
      {
-      src: "/imagenes/obraspictoricas/cumple.jpg",
+      src: "/mi-portafolio/imagenes/obraspictoricas/cumple.jpg",
       description: "En este cuadro busco reconectar con mi yo de antes y mi yo de ahora. Me represento junto a mi versión infantil en un mismo cumpleaños; ambas imágenes proceden de celebraciones reales, como una forma de unir dos momentos clave de mi vida. A través de tonos pastel y una estética asociada a la infancia, abordo la inocencia como punto de partida y su transición hacia una etapa en la que, a los veinte años, empiezo a sentirme perdida. Aunque el tiempo marca diferencias visibles entre ambas figuras, el fondo y la composición refuerzan la idea de que sigo siendo la misma persona. La obra dialoga con mi TFG sobre la inocencia infantil y su transformación, y toma como referente visual el universo de Melanie Martinez, especialmente la estética Cry Baby y canciones como Pity Party donde la celebración convive con una sensación de vacío. El cuadro funciona así como un reencuentro íntimo entre lo que fui y lo que soy.",
       info: {
         title: "Velas encendidas, 2025",
@@ -87,7 +87,7 @@ const ObrasPictoricas = () => {
     },
 
     {
-      src: "/imagenes/obraspictoricas/abs1.jpg",
+      src: "/mi-portafolio/imagenes/obraspictoricas/abs1.jpg",
       description:
         "Obra en la que me dejo fluir con el uso del acrílico, abrazando incluso los errores inesperados y permitiendo que la pintura evolucione libremente, logrando una abstracción especialmente interesante.",
       info: {
@@ -99,7 +99,7 @@ const ObrasPictoricas = () => {
     },
 
     {
-      src: "/imagenes/obraspictoricas/abs2.jpg",
+      src: "/mi-portafolio/imagenes/obraspictoricas/abs2.jpg",
       description:
         "Obra en la que me dejo fluir con el uso del acrílico, abrazando incluso los errores inesperados y permitiendo que la pintura evolucione libremente, logrando una abstracción especialmente interesante en donde destaca sobre todo la textura.",
       info: {
@@ -120,14 +120,14 @@ const ObrasPictoricas = () => {
      
       },
       series: [
-        { src: "/imagenes/obraspictoricas/1.jpg" },
-        { src: "/imagenes/obraspictoricas/2.jpg"},
-        { src: "/imagenes/obraspictoricas/3.jpg" },
-        { src: "/imagenes/obraspictoricas/4.jpg" },
-        { src: "/imagenes/obraspictoricas/5.jpg" },
-        { src: "/imagenes/obraspictoricas/6.jpg" },
-        { src: "/imagenes/obraspictoricas/7.jpg" },
-        { src: "/imagenes/obraspictoricas/8.jpg" },
+        { src: "/mi-portafolio/imagenes/obraspictoricas/1.jpg" },
+        { src: "/mi-portafolio/imagenes/obraspictoricas/2.jpg"},
+        { src: "/mi-portafolio/imagenes/obraspictoricas/3.jpg" },
+        { src: "/mi-portafolio/imagenes/obraspictoricas/4.jpg" },
+        { src: "/mi-portafolio/imagenes/obraspictoricas/5.jpg" },
+        { src: "/mi-portafolio/imagenes/obraspictoricas/6.jpg" },
+        { src: "/mi-portafolio/imagenes/obraspictoricas/7.jpg" },
+        { src: "/mi-portafolio/imagenes/obraspictoricas/8.jpg" },
       ],
     },
   ];

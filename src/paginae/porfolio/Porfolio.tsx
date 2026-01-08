@@ -53,12 +53,12 @@ export const Porfolio = () => {
   
 
   const tarjetasPorfolio = [
-  { id: 1, titulo: "Ilustración digital", link: "/porfolio/Ilustracion", imagen: "/imagenes/ilustracion/cordero xilo2.jpg" },
-  { id: 2, titulo: "Obras pictóricas", link: "/porfolio/ObrasPictoricas", imagen: "/imagenes/obraspictoricas/durmiendo.jpg" },
-  { id: 3, titulo: "Diseño de tatuajes", link: "/porfolio/Tatuajes", imagen: "/imagenes/tatus/conejillo 1.jpg" },
-  { id: 4, titulo: "Estampación xilográfica", link: "/porfolio/Xilografia", imagen: "/imagenes/xilo/pucca.jpg" },
-  { id: 5, titulo: "Accesorios personalizados", link: "/porfolio/Accesorios", imagen: "/imagenes/charms/charm1.jpg" },
-  { id: 6, titulo: "Otros", link: "/porfolio/Otros", imagen: "/imagenes/otros/cordero.jpg" },
+  { id: 1, titulo: "Ilustración digital", link: "/porfolio/Ilustracion", imagen: "imagenes/ilustracion/cordero xilo2.jpg" },
+  { id: 2, titulo: "Obras pictóricas", link: "/porfolio/ObrasPictoricas", imagen: "imagenes/obraspictoricas/durmiendo.jpg" },
+  { id: 3, titulo: "Diseño de tatuajes", link: "/porfolio/Tatuajes", imagen: "imagenes/tatus/conejillo 1.jpg" },
+  { id: 4, titulo: "Estampación xilográfica", link: "/porfolio/Xilografia", imagen: "imagenes/xilo/pucca.jpg" },
+  { id: 5, titulo: "Accesorios personalizados", link: "/porfolio/Accesorios", imagen: "imagenes/charms/charm1.jpg" },
+  { id: 6, titulo: "Otros", link: "/porfolio/Otros", imagen: "imagenes/otros/cordero.jpg" },
 ];
 
   const navigate = useNavigate();
@@ -138,7 +138,7 @@ window.location.reload();
     </NavigationMenuItem>
 
 <NavigationMenuItem>
-      <a href="/porfolio#curriculum">
+      <a href="#curriculum">
          <NavigationMenuLink className={`${navigationMenuTriggerStyle()} text-md hover:bg-[#fb93c4] hover:text-white transition-all `} >
          Sobre mí
           </NavigationMenuLink>
@@ -146,7 +146,7 @@ window.location.reload();
     </NavigationMenuItem>
 
     <NavigationMenuItem>
-      <a href="/porfolio#servicios">
+      <a href="#servicios">
          <NavigationMenuLink className={`${navigationMenuTriggerStyle()} text-md hover:bg-[#fb93c4] hover:text-white transition-all `} >
          Servicios
           </NavigationMenuLink>
@@ -154,7 +154,7 @@ window.location.reload();
     </NavigationMenuItem>
    
     <NavigationMenuItem>
-      <a href="/porfolio#contactus">
+      <a href="#contactus">
          <NavigationMenuLink className={`${navigationMenuTriggerStyle()} text-md hover:bg-[#fb93c4] hover:text-white transition-all `} >
 Contacto
           </NavigationMenuLink>

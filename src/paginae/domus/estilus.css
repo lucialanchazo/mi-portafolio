@@ -1,0 +1,29 @@
+
+
+.fondo-home{
+    background-color: rgba(242, 190, 190, 0.899);
+    height: 100vh;
+    color: rgba(0, 0, 0, 0.899)
+
+
+}
+
+.titulus {
+    font-size: 3rem;
+    font-family: "Pinyon Script", cursive;
+}
+
+.cruz {
+    
+    width: 12rem;
+}
+
+.botones > Button {
+ background-color: rgba(161, 100, 100, 0.899);
+
+}
+
+ .botones > Button:hover {
+ background-color: rgba(122, 76, 76, 0.899);
+
+}
